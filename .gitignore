@@ -3,3 +3,10 @@
 ._*
 .localized
 Icon?
+
+# macOS app build artifacts
+macos-app/.venv/
+macos-app/build/
+macos-app/dist/
+__pycache__/
+*.pyc
